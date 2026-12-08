@@ -1,0 +1,579 @@
+{
+  "profile": {
+    "name": "Sumanth Nalamalapu",
+    "short": "Sumanth",
+    "handle": "sumanth",
+    "username": "N-V-Sumanth-Reddy",
+    "email": "sumanth.nalamalapu@gmail.com",
+    "headline": "Knowledge Graphs & Agentic AI",
+    "tagline": "M.S. Data Science @ Texas A&M · Research Assistant, Digital Twin / TAU Lab",
+    "status": "always up for knowledge graphs, local models, or the next hackathon",
+    "contact": {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/"
+    },
+    "signoff": "MERGE (you)-[:CONNECTED_TO]->(sumanth)"
+  },
+  "links": [
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "logo": "linkedin",
+      "color": "0A66C2"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://sumanth-reddy.lovable.app",
+      "logo": "googlechrome",
+      "color": "0F766E"
+    }
+  ],
+  "hero": {
+    "mode": "portrait",
+    "prompt": "sumanth.traverse(\"what do you build?\", hops=3)",
+    "file": "agent.py",
+    "params": "hops=3 · top_k=5",
+    "clusters": [
+      "papers",
+      "manuals",
+      "sensors"
+    ],
+    "domains": [
+      "nuclear",
+      "health",
+      "materials",
+      "animal sci",
+      "petroleum",
+      "biology",
+      "transport"
+    ],
+    "output": [
+      {
+        "text": "hybrid KG + RAG behind agentic systems",
+        "metric": "8 projects"
+      },
+      {
+        "text": "KGs from PDFs, manuals and MQTT telemetry",
+        "metric": "+22–25% F1"
+      },
+      {
+        "text": "graph-grounded agents with cited answers",
+        "metric": "+26% faithfulness"
+      },
+      {
+        "text": "edge KG-RAG agents over 10K+ manuals",
+        "metric": "patent filed"
+      },
+      {
+        "text": "...and every pipeline is benchmarked before it ships."
+      }
+    ],
+    "done": "hops=3 · grounded=True · cited=True"
+  },
+  "highlights": [
+    {
+      "value": "+26%",
+      "label": "faithfulness from KGs"
+    },
+    {
+      "value": "10K+",
+      "label": "manuals → one KG"
+    },
+    {
+      "value": "2× Winner",
+      "label": "TAMU Datathon '25"
+    },
+    {
+      "value": "Finalist",
+      "label": "Google Agentic AI '25"
+    }
+  ],
+  "graph": {
+    "query": "MATCH (s:Researcher {name: \"Sumanth\"})-[:BUILT]->(w)-[:USES]->(t) RETURN s, w, t",
+    "hubs": [
+      {
+        "name": "KG Construction",
+        "work": [
+          "Ontology KGs",
+          "Doc → KG",
+          "Incremental KG"
+        ],
+        "tools": [
+          "FalkorDB",
+          "Neo4j",
+          "AutoSchemaKG",
+          "KG-Gen"
+        ]
+      },
+      {
+        "name": "Graph Retrieval",
+        "work": [
+          "Multi-hop",
+          "Tree-over-graph",
+          "Subgraphs"
+        ],
+        "tools": [
+          "GraphRAG",
+          "BM25 + dense",
+          "Re-ranking"
+        ]
+      },
+      {
+        "name": "Agentic Systems",
+        "work": [
+          "Edge agents",
+          "NL-to-SQL",
+          "Vision agents"
+        ],
+        "tools": [
+          "LangGraph",
+          "vLLM",
+          "Ollama",
+          "ReAct"
+        ]
+      },
+      {
+        "name": "Models & Evals",
+        "work": [
+          "Fine-tuning",
+          "Local vs frontier",
+          "RL + KG"
+        ],
+        "tools": [
+          "RAGAS",
+          "DeepEval",
+          "PyTorch",
+          "DQN"
+        ]
+      }
+    ],
+    "crossLinks": [
+      [
+        "Ollama",
+        "KG Construction"
+      ],
+      [
+        "GraphRAG",
+        "KG Construction"
+      ]
+    ]
+  },
+  "projectsNote": "Cards link to the code where it's public (<a href=\"https://github.com/N-V-Sumanth-Reddy\">GitHub</a>, including the <a href=\"https://github.com/N-V-Sumanth-Reddy/RAG_Bench_marking_Implementation_of_LLM-s\">RAGBench harness</a>); research and company work link to <a href=\"https://www.linkedin.com/in/sumanth-reddy-n/\">LinkedIn</a>.",
+  "projects": [
+    {
+      "id": "kg-extraction",
+      "name": "KG Extraction Pipelines",
+      "domain": "Research · Digital Twin / TAU Lab",
+      "summary": "Multimodal pipelines (LangChain, FalkorDB) that turn PDFs, tables, figures, manuals and MQTT telemetry into graphs, with entity resolution and merging.",
+      "metric": "+22–25%",
+      "metricLabel": "relation-extraction F1",
+      "stack": [
+        "LangChain",
+        "FalkorDB",
+        "MQTT / IoT"
+      ],
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "linkLabel": "research ↗"
+    },
+    {
+      "id": "kg-rag",
+      "name": "KG-Augmented Agentic RAG",
+      "domain": "Research · Digital Twin / TAU Lab",
+      "summary": "vLLM-served agents comparing multi-hop traversal, tree-over-graph and focused subgraphs vs the whole graph; grounding also lifted task success 19%.",
+      "metric": "+26%",
+      "metricLabel": "answer faithfulness",
+      "stack": [
+        "vLLM",
+        "Multi-hop",
+        "Tree-over-graph"
+      ],
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "linkLabel": "research ↗"
+    },
+    {
+      "id": "kg-bench",
+      "name": "KG Construction Benchmarks",
+      "domain": "Research · Digital Twin / TAU Lab",
+      "summary": "Schema-induced vs ontology-driven builds, local vs frontier extractors, on fixed corpora: triple yield, noise rate, label balance, run-to-run stability.",
+      "metric": "4",
+      "metricLabel": "quality axes scored",
+      "stack": [
+        "AutoSchemaKG",
+        "GraphRAG",
+        "KG-Gen",
+        "Local LLMs"
+      ],
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "linkLabel": "research ↗"
+    },
+    {
+      "id": "edge-agents",
+      "name": "Edge KG-RAG Agents",
+      "domain": "Industry · Honeywell",
+      "summary": "Zero-cloud multi-agent app: a KG-RAG agent over a graph built from 10K+ manuals, paired with a fine-tuned NL-to-SQL agent on time-series data.",
+      "metric": "10K+",
+      "metricLabel": "manuals in the graph",
+      "stack": [
+        "Multi-agent",
+        "KG-RAG",
+        "Fine-tuned LLM",
+        "Edge"
+      ],
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "linkLabel": "linkedin ↗"
+    },
+    {
+      "id": "hybrid-rag",
+      "name": "Citation-Grounded RAG Search",
+      "domain": "Project · TREC-COVID, 171K docs",
+      "summary": "BM25 + dense retrieval, RRF fusion and cross-encoder re-ranking; cited answers from a local Llama 3.1 8B at 90.9% faithfulness.",
+      "metric": "0.812",
+      "gauge": 81,
+      "metricLabel": "nDCG@10 (was 0.620)",
+      "stack": [
+        "FAISS",
+        "BM25 + dense",
+        "Cross-encoder",
+        "Llama 3.1"
+      ],
+      "url": "https://github.com/N-V-Sumanth-Reddy/ISR-Project",
+      "repo": true,
+      "linkLabel": "repo ↗"
+    },
+    {
+      "id": "rag-robustness",
+      "name": "RAG Robustness Benchmarks",
+      "domain": "Project · RGB + RAGBench",
+      "summary": "Harnesses for noise robustness, negative rejection, information integration and counterfactuals, plus groundedness and coverage, with Gradio UIs.",
+      "metric": "2",
+      "metricLabel": "benchmarks implemented",
+      "stack": [
+        "RGB",
+        "RAGBench",
+        "Gradio",
+        "OpenAI API"
+      ],
+      "url": "https://github.com/N-V-Sumanth-Reddy/RGB_Benchmarking-implentation-of-LLM-s",
+      "repo": true,
+      "linkLabel": "repo ↗"
+    },
+    {
+      "id": "pdf-extract",
+      "name": "PDF Extraction for RAG",
+      "domain": "Project · Document parsing",
+      "summary": "Five extractors (PyMuPDF, Docling, Unstructured.io, Ollama vision, Claude) compared on speed, quality, cost and table/image recovery in FAISS RAG.",
+      "metric": "4 s",
+      "metricLabel": "vs ~10 min LLM vision",
+      "stack": [
+        "Docling",
+        "PyMuPDF",
+        "FAISS",
+        "Ollama"
+      ],
+      "url": "https://github.com/N-V-Sumanth-Reddy/PDF-parser-Comparison-for-RAG-applications",
+      "repo": true,
+      "linkLabel": "repo ↗"
+    },
+    {
+      "id": "nkbank-rag",
+      "name": "Multimodal RAG for Banking",
+      "domain": "Industry · nkBank",
+      "summary": "Multimodal RAG over 4,000 documents (Ollama, ChromaDB, unstructured.io), +30% recall@5 over baseline; 5+ AI POCs shipped on FastAPI and Docker.",
+      "metric": "97%",
+      "gauge": 97,
+      "metricLabel": "precision@5",
+      "stack": [
+        "Ollama",
+        "ChromaDB",
+        "FastAPI",
+        "Docker"
+      ],
+      "url": "https://www.linkedin.com/in/sumanth-reddy-n/",
+      "linkLabel": "linkedin ↗"
+    }
+  ],
+  "research": {
+    "intro": "Open questions I'm working on, at every step of the KG pipeline:",
+    "threads": [
+      {
+        "name": "Triplet-level accuracy",
+        "detail": "how precise each extracted fact is, and how stable extraction stays across repeat runs on the same corpus"
+      },
+      {
+        "name": "Subgraphs vs one giant graph",
+        "detail": "when focused, task-scoped subgraphs beat querying the whole graph"
+      },
+      {
+        "name": "Incremental KG construction",
+        "detail": "growing the graph as new documents and sensor streams arrive, without a full rebuild"
+      },
+      {
+        "name": "RL + KG",
+        "detail": "reinforcement learning (Q-learning, DQN, custom reward design) for graph construction and traversal"
+      },
+      {
+        "name": "Next up",
+        "detail": "multimodal KGs, schema and ontology induction, and post-training for more dependable agents"
+      }
+    ]
+  },
+  "career": [
+    {
+      "tag": "2019 · init()",
+      "title": "B.Tech EE · IIT Palakkad",
+      "detail": "electrical engineering"
+    },
+    {
+      "tag": "2023 · epoch 1",
+      "title": "Test Automation · SEDEMAC",
+      "detail": "time-series anomaly detection",
+      "boost": true
+    },
+    {
+      "tag": "2025 · epoch 2",
+      "title": "AI Engineer · nkBank",
+      "detail": "multimodal RAG · 97% P@5",
+      "boost": true
+    },
+    {
+      "tag": "2025 · new dataset",
+      "title": "M.S. Data Science · TAMU",
+      "detail": "GPA 3.9 · Hagan Scholar",
+      "boost": true
+    },
+    {
+      "tag": "2025 · epoch 4",
+      "title": "Research Asst · TAU Lab",
+      "detail": "KG + agentic RAG · 8 projects",
+      "boost": true
+    },
+    {
+      "tag": "2026 · epoch 5",
+      "title": "AI Eng Intern · Honeywell",
+      "detail": "edge KG-RAG · 10K+ manuals",
+      "boost": true
+    },
+    {
+      "tag": "next checkpoint",
+      "title": "joining Honeywell",
+      "detail": "full-time · stay tuned"
+    }
+  ],
+  "hackathons": {
+    "intro": "Give me a weekend, a problem I've never seen, and a good team, and I'm all in.",
+    "log": [
+      {
+        "year": "2025",
+        "role": "2× WINNER",
+        "event": "TAMU Datathon"
+      },
+      {
+        "year": "2025",
+        "role": "FINALIST",
+        "event": "Google Agentic AI Hackathon"
+      },
+      {
+        "year": "2025",
+        "role": "JUDGE & MENTOR",
+        "event": "HackMIT"
+      }
+    ],
+    "recognitions": [
+      "TEX-E Fellow 2026 (MIT Martin Trust Center × Greentown Labs)",
+      "Hagan Scholar 2025",
+      "Regional Maths Olympiad Scholar 2017"
+    ]
+  },
+  "modelCard": {
+    "pipeline_tag": "knowledge-graph-question-answering",
+    "base_model": "B.Tech Electrical Engineering (IIT Palakkad, 2019–23)",
+    "fine_tuned_on": [
+      "nuclear engineering",
+      "health digital twins",
+      "materials science",
+      "animal science",
+      "petroleum engineering",
+      "biology",
+      "transportation"
+    ],
+    "training": {
+      "industry": "Test Automation, SEDEMAC → AI Engineer, nkBank → AI Engineering Intern, Honeywell",
+      "graduate": "M.S. Data Science, Texas A&M (GPA 3.9)",
+      "current": "Graduate Research Assistant, Digital Twin Lab / TAU Lab"
+    },
+    "intended_use": [
+      "hybrid KG + RAG behind agentic systems",
+      "ontology KGs over MQTT / IoT telemetry",
+      "document KGs from manuals and papers",
+      "multi-hop and tree-over-graph retrieval",
+      "on-prem agents on local models"
+    ],
+    "eval_policy": "KG method, model and agent pattern are each picked by benchmark, never by default",
+    "limitations": "will ask how your triples were extracted before trusting the answer",
+    "license": "open to hackathons, collaborations and knowledge-graph talk"
+  },
+  "requirements": [
+    {
+      "group": "knowledge graphs",
+      "items": [
+        "neo4j",
+        "falkordb",
+        "autoschemakg",
+        "graphrag",
+        "kg-gen",
+        "docling",
+        "unstructured"
+      ]
+    },
+    {
+      "group": "rag & retrieval",
+      "items": [
+        "bm25",
+        "dense-retrieval",
+        "rrf",
+        "cross-encoders",
+        "faiss",
+        "chromadb"
+      ]
+    },
+    {
+      "group": "evaluation",
+      "items": [
+        "deepeval",
+        "ragas",
+        "alce",
+        "llm-as-judge",
+        "rgb",
+        "ragbench"
+      ]
+    },
+    {
+      "group": "reinforcement learning",
+      "items": [
+        "q-learning",
+        "dqn",
+        "reward-design"
+      ]
+    },
+    {
+      "group": "models & compute",
+      "items": [
+        "pytorch",
+        "transformers",
+        "vllm",
+        "ollama",
+        "fine-tuning",
+        "xgboost",
+        "slurm"
+      ]
+    },
+    {
+      "group": "frameworks",
+      "items": [
+        "langchain",
+        "langgraph",
+        "pyspark",
+        "kafka",
+        "airflow",
+        "databricks",
+        "docker",
+        "aws"
+      ]
+    },
+    {
+      "group": "languages",
+      "items": [
+        "python",
+        "cpp",
+        "sql"
+      ]
+    }
+  ],
+  "kgLive": {
+    "command": "build --sources papers,manuals,mqtt --incremental --watch",
+    "caption": "An illustrative loop of how I work: sources stream in as triples, the graph grows incrementally and merges entities across domains, and an agent answers by walking multi-hop paths and citing what it used.",
+    "sources": [
+      {
+        "id": "papers",
+        "label": "papers/",
+        "tag": "pdf",
+        "kind": "doc"
+      },
+      {
+        "id": "manuals",
+        "label": "manuals/",
+        "tag": "ops",
+        "kind": "manual"
+      },
+      {
+        "id": "sensors",
+        "label": "mqtt://sensors/+",
+        "kind": "stream"
+      }
+    ],
+    "domains": [
+      "nuclear",
+      "health",
+      "materials",
+      "animal sci",
+      "petroleum",
+      "biology",
+      "transport"
+    ],
+    "triples": [
+      {
+        "from": "manuals",
+        "domain": "nuclear",
+        "text": "(pump)-[:FEEDS]->(coolant loop)"
+      },
+      {
+        "from": "papers",
+        "domain": "health",
+        "text": "(patient)-[:HAS_TWIN]->(model)"
+      },
+      {
+        "from": "sensors",
+        "domain": "transport",
+        "text": "(sensor)-[:ON]->(corridor)"
+      },
+      {
+        "from": "papers",
+        "domain": "materials",
+        "text": "(alloy)-[:HAS]->(yield strength)"
+      },
+      {
+        "from": "manuals",
+        "domain": "petroleum",
+        "text": "(well)-[:PRODUCES]->(flow rate)"
+      },
+      {
+        "from": "sensors",
+        "domain": "animal sci",
+        "text": "(herd)-[:SHOWS]->(low intake)"
+      },
+      {
+        "from": "papers",
+        "domain": "biology",
+        "text": "(gene)-[:REGULATES]->(protein)"
+      }
+    ],
+    "queries": [
+      {
+        "ask": "which studies share a method?",
+        "from": "health",
+        "to": "biology",
+        "start": "trial A",
+        "end": "assay B",
+        "answer": "3 hops · shared method found · cited: 2 papers"
+      },
+      {
+        "ask": "what links well telemetry to corrosion?",
+        "from": "petroleum",
+        "to": "materials",
+        "start": "well telemetry",
+        "end": "corrosion study",
+        "answer": "3 hops · grounded=True · cited: manual §4.2, 1 paper"
+      }
+    ]
+  }
+}

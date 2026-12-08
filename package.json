@@ -1,0 +1,18 @@
+{
+  "name": "sumanth-profile",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Animated, self-generated GitHub profile README for Sumanth Reddy.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.34.5"
+  }
+}
